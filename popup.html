@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat AI Agent</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 Chat AI Agent</h1>
+      <p class="subtitle">Trích xuất chat và gửi đến AI</p>
+    </header>
+
+    <div class="extract-section">
+      <h3>📥 Trích xuất hội thoại</h3>
+      <div class="button-group">
+        <button id="extractCustomer" class="btn btn-primary">👤 Khách hàng</button>
+        <button id="extractAll" class="btn btn-primary">📋 Tất cả</button>
+        <button id="extractLatest" class="btn btn-primary">⚡ Gần nhất</button>
+      </div>
+    </div>
+
+    <div class="chat-preview">
+      <h3>💬 Nội dung đã trích xuất</h3>
+      <div id="chatContent" class="chat-content">
+        <p class="placeholder">Nhấn "Lấy nội dung chat" để bắt đầu...</p>
+      </div>
+      <div class="preview-actions">
+        <button id="sendToAI" class="btn btn-success" disabled>🚀 Gửi đến AI</button>
+        <button id="clearContent" class="btn btn-danger" disabled>🗑️ Xóa</button>
+      </div>
+    </div>
+
+    <div class="response-section">
+      <h3>🎯 Phản hồi từ AI</h3>
+      <div id="aiResponse" class="ai-response">
+        <p class="placeholder">Câu trả lời từ AI sẽ hiển thị ở đây...</p>
+      </div>
+    </div>
+
+    <div class="config-section">
+      <h3>⚙️ Cấu hình API</h3>
+      <div class="form-group">
+        <label for="apiUrl">API URL:</label>
+        <input type="text" id="apiUrl" placeholder="https://api.example.com/chat" />
+      </div>
+      <div class="form-group">
+        <label for="apiKey">API Key (tùy chọn):</label>
+        <input type="password" id="apiKey" placeholder="Nhập API key nếu cần" />
+      </div>
+      <button id="saveConfig" class="btn btn-secondary">💾 Lưu cấu hình</button>
+    </div>
+
+    <div class="status-bar">
+      <span id="statusText">Sẵn sàng</span>
+      <div id="loadingSpinner" class="spinner" style="display: none;"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
