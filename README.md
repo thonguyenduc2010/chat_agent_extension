@@ -272,4 +272,3 @@ Nếu có câu hỏi hoặc góp ý, vui lòng tạo issue trên GitHub.
 
 ---
 
-**Made with ❤️ for better AI interaction**
